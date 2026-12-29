@@ -1,0 +1,62 @@
+Real recordings used in this game, all from Wikimedia Commons.
+
+anvil
+  licence: CC BY 4.0
+  credit: Work With Sounds / Commons (WWS Blacksmith anvil)
+  source: https://upload.wikimedia.org/wikipedia/commons/f/f8/WWS_Blacksmith8217sanvil.ogg
+
+forge
+  licence: CC BY 4.0
+  credit: Work With Sounds / Commons (WWS Smithy steel forging)
+  source: https://upload.wikimedia.org/wikipedia/commons/5/50/WWS_Smithysteelforging2.ogg
+
+twohammers
+  licence: CC BY 4.0
+  credit: Work With Sounds / Commons (WWS two hammers)
+  source: https://upload.wikimedia.org/wikipedia/commons/0/0d/WWS_Watersmithyforgingwithtwohammers.ogg
+
+fire
+  licence: CC BY 4.0
+  credit: Work With Sounds / Commons (WWS fire of the forge)
+  source: https://upload.wikimedia.org/wikipedia/commons/0/01/WWS_Fireoftheforge.ogg
+
+gravel
+  licence: CC BY 4.0
+  credit: Gravity Sound, Footstep on Gravel
+  source: https://upload.wikimedia.org/wikipedia/commons/f/f7/Footstep_on_Gravel_%28Gravity_Sound%29.mp3
+
+stream
+  licence: CC0
+  credit: jackthemurray, stream river water up close
+  source: https://upload.wikimedia.org/wikipedia/commons/5/54/433589_jackthemurray_stream-river-water-up-close.wav
+
+trickle
+  licence: CC0
+  credit: FractalStudios, water trickle
+  source: https://upload.wikimedia.org/wikipedia/commons/a/a6/363120_fractalstudios_water-trickle.wav
+
+wind
+  licence: CC BY-SA 4.0
+  credit: Wind in Swedish pine forest, Commons
+  source: https://upload.wikimedia.org/wikipedia/commons/f/f3/Wind_in_Swedish_pine_forest_at_25_mps.ogg
+
+gust
+  licence: CC BY-SA 4.0
+  credit: Strong winds before the rain, Commons
+  source: https://upload.wikimedia.org/wikipedia/commons/1/1d/Strong_winds_before_the_Rain.ogg
+
+bell
+  licence: Public domain
+  credit: stephan, Striking a bell 15cm large
+  source: https://upload.wikimedia.org/wikipedia/commons/2/2c/Striking_a_bell_15cm_large.ogg
+
+crackle
+  licence: Public domain
+  credit: stephan, wood fire crackling
+  source: https://upload.wikimedia.org/wikipedia/commons/8/80/Bones_breaking_wood_fire_ice_crackling.ogg
+
+saw
+  licence: CC BY 4.0
+  credit: Work With Sounds / Commons (WWS wood saw)
+  source: https://upload.wikimedia.org/wikipedia/commons/2/2d/WWS_Wheelwrightwoodsaw.ogg
+
