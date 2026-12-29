@@ -171,6 +171,9 @@ export class Chapter {
     this.log('start');
     this.scene = 'arrival';
     this.audio.play('sfx/bell_1.mp3', SPOT.door.x, SPOT.door.y, { gain: 0.9, ref: 6, roll: 0.5 });
+    this.say(1, null);
+    this.say(2, null);
+    this.say(3, null);
   }
 
   update(dt) {
